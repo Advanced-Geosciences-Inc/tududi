@@ -141,7 +141,7 @@
     "@lezer/highlight": "^1.2.5",
     "@modelcontextprotocol/sdk": "^1.29.0",
     "@playwright/test": "^1.57.0",
-    "axios": "^1.16.0",
+    "axios": "^1.22.0",
     "bcrypt": "~6.0.0",
     "chrono-node": "^2.10.1",
     "compression": "~1.8.0",
